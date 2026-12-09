@@ -2,6 +2,8 @@
 
 **Languages:** [English](README.md) | [Русский](README.ru.md)
 
+[Официальная страница проекта](https://stanleyll0yd.github.io/ru/apps/disk-usage/)
+
 Быстрый и приватный анализатор диска для macOS на SwiftUI.
 
 ## Зачем DiskUsage

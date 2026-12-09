@@ -2,6 +2,8 @@
 
 **Languages:** [English](README.md) | [Русский](README.ru.md)
 
+[Official project page](https://stanleyll0yd.github.io/en/apps/disk-usage/)
+
 A fast, privacy-first disk space analyzer for macOS built with SwiftUI.
 
 ## Why DiskUsage
